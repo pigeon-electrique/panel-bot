@@ -1,0 +1,3 @@
+# Cache des statistiques et données temporaires
+# Ce dossier contiendra les fichiers de cache pour améliorer les performances.
+# Exemples : stats_cache.json, user_cache.json

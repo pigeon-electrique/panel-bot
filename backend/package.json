@@ -1,0 +1,22 @@
+{
+  "name": "discord-panel-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Discord Panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.21.0",
+    "@fastify/cors": "^8.3.0",
+    "@fastify/cookie": "^9.1.0",
+    "@fastify/static": "^6.10.1",
+    "discord.js": "^14.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

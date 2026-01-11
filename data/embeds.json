@@ -1,0 +1,37 @@
+{
+  "embeds": {
+    "1768141054134": {
+      "id": "1768141054134",
+      "name": "Test",
+      "data": {
+        "title": "test2",
+        "description": "test3",
+        "url": "",
+        "color": "#07279d",
+        "timestamp": "2025-12-30T02:09",
+        "author": {
+          "name": "",
+          "url": "",
+          "icon_url": ""
+        },
+        "thumbnail": {
+          "url": ""
+        },
+        "image": {
+          "url": ""
+        },
+        "footer": {
+          "text": "tes2",
+          "icon_url": ""
+        },
+        "fields": [],
+        "buttons": []
+      },
+      "createdAt": "2026-01-11T14:17:34.134Z",
+      "updatedAt": "2026-01-11T14:17:34.134Z"
+    }
+  },
+  "templates": {},
+  "scheduled": [],
+  "lastUpdated": "2026-01-11T14:15:53.531Z"
+}

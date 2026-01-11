@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1768133971009",
+    "userId": "123456789",
+    "username": "AdminUser",
+    "action": "CONFIG_UPDATE",
+    "details": {
+      "category": "recruitment",
+      "enabled": true
+    },
+    "timestamp": "2026-01-11T12:19:31.009Z"
+  },
+  {
+    "id": "1768133971009",
+    "userId": "987654321",
+    "username": "ModUser",
+    "action": "LOGIN",
+    "details": {
+      "ip": "192.168.1.2"
+    },
+    "timestamp": "2026-01-11T12:19:31.009Z"
+  },
+  {
+    "id": "1768133971010",
+    "userId": "987654321",
+    "username": "ModUser",
+    "action": "ANTI_AFK_MOVE",
+    "details": {
+      "targetUserId": "555666777",
+      "reason": "Inactivité détectée"
+    },
+    "timestamp": "2026-01-11T12:19:31.010Z"
+  },
+  {
+    "id": "1768133971010",
+    "userId": "123456789",
+    "username": "AdminUser",
+    "action": "LOGOUT",
+    "details": {},
+    "timestamp": "2026-01-11T12:19:31.010Z"
+  }
+]

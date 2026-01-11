@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/effectif/page": "app/effectif/page.js",
+  "/embed/page": "app/embed/page.js",
+  "/historique/page": "app/historique/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/audit/page": "app/audit/page.js",
+  "/commands/page": "app/commands/page.js",
+  "/embed/builder/page": "app/embed/builder/page.js",
+  "/login/page": "app/login/page.js",
+  "/recruitment/page": "app/recruitment/page.js",
+  "/history/page": "app/history/page.js",
+  "/roles/page": "app/roles/page.js",
+  "/page": "app/page.js",
+  "/search/page": "app/search/page.js",
+  "/setup/page": "app/setup/page.js"
+}
